@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Richange - Crypto Exchange Togo | Acheter et Vendre Bitcoin, USDT</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%23FF9500'/%3E%3Cpath d='M 50 20 A 30 30 0 0 1 75 65 L 65 65 A 20 20 0 0 0 50 35 Z' fill='%231a3a5c'/%3E%3C/svg%3E" alt="Richange" class="logo-img">
+                <span>Richange</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li><a href="achat.html">Acheter</a></li>
+                <li><a href="vente.html">Vendre</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Achetez et Vendez de la Cryptomonnaie au Togo</h1>
+                <p>Plateforme sécurisée pour acheter Bitcoin, USDT, Ethereum avec T-Money et Flooz. Rapide, simple et fiable.</p>
+                <div class="hero-buttons">
+                    <a href="achat.html" class="btn btn-primary">
+                        <i class="fas fa-shopping-cart"></i> Acheter Crypto
+                    </a>
+                    <a href="vente.html" class="btn btn-secondary">
+                        <i class="fas fa-exchange-alt"></i> Vendre Crypto
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="crypto-cards">
+                    <div class="card bitcoin">
+                        <i class="fab fa-bitcoin"></i>
+                        <span>Bitcoin</span>
+                    </div>
+                    <div class="card ethereum">
+                        <i class="fab fa-ethereum"></i>
+                        <span>Ethereum</span>
+                    </div>
+                    <div class="card usdt">
+                        <i class="fas fa-dollar-sign"></i>
+                        <span>USDT</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>Pourquoi Choisir Richange ?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Sécurisé</h3>
+                    <p>Transactions vérifiées manuellement pour votre sécurité</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Rapide</h3>
+                    <p>Validation et transfert en quelques minutes</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>T-Money & Flooz</h3>
+                    <p>Paiement facile avec mobile money</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-headset"></i>
+                    <h3>Support 24/7</h3>
+                    <p>Assistance disponible à tout moment</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2>Comment Ça Marche ?</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Créez un compte</h3>
+                    <p>Inscription rapide et vérification simple</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Effectuez un paiement</h3>
+                    <p>Payez avec T-Money ou Flooz</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Recevez vos cryptos</h3>
+                    <p>Recevez vos cryptomonnaies sur votre wallet</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contactez-Nous</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>contact@richange.tg</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <p>+228 90485637 / +228 97918674</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>Lomé, Togo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Richange. Tous droits réservés.</p>
+            <p>Plateforme d'échange de cryptomonnaie au Togo</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
