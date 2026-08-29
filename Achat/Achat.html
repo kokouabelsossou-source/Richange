@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acheter Crypto - Richange</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%23FF9500'/%3E%3Cpath d='M 50 20 A 30 30 0 0 1 75 65 L 65 65 A 20 20 0 0 0 50 35 Z' fill='%231a3a5c'/%3E%3C/svg%3E" alt="Richange" class="logo-img">
+                <span>Richange</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="achat.html" class="active">Acheter</a></li>
+                <li><a href="vente.html">Vendre</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Achat Form Section -->
+    <section class="form-section">
+        <div class="container">
+            <div class="form-container">
+                <h1><i class="fas fa-shopping-cart"></i> Acheter de la Cryptomonnaie</h1>
+                <p class="form-subtitle">Remplissez le formulaire ci-dessous pour acheter vos cryptos</p>
+
+                <form id="achatForm" class="crypto-form">
+                    <!-- Informations Personnelles -->
+                    <div class="form-group">
+                        <label for="nom">Nom complet *</label>
+                        <input type="text" id="nom" name="nom" required placeholder="Votre nom complet">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telephone">Téléphone *</label>
+                        <input type="tel" id="telephone" name="telephone" required placeholder="+228 XX XX XX XX">
+                    </div>
+
+                    <!-- Détails de la Transaction -->
+                    <div class="form-group">
+                        <label for="crypto">Cryptomonnaie *</label>
+                        <select id="crypto" name="crypto" required>
+                            <option value="">Sélectionnez une crypto</option>
+                            <option value="bitcoin">Bitcoin (BTC)</option>
+                            <option value="ethereum">Ethereum (ETH)</option>
+                            <option value="usdt">Tether (USDT)</option>
+                            <option value="bnb">BNB</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="montant-xof">Montant en FCFA (XOF) *</label>
+                        <input type="number" id="montant-xof" name="montant_xof" required placeholder="Ex: 50000" min="5000">
+                        <small>Minimum: 5,000 FCFA</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="wallet-address">Adresse de votre Wallet *</label>
+                        <input type="text" id="wallet-address" name="wallet_address" required placeholder="Votre adresse crypto">
+                        <small>Assurez-vous que l'adresse est correcte</small>
+                    </div>
+
+                    <!-- Moyen de Paiement -->
+                    <div class="form-group">
+                        <label>Moyen de paiement *</label>
+                        <div class="payment-options">
+                            <label class="payment-option">
+                                <input type="radio" name="payment_method" value="tmoney" required>
+                                <span class="payment-icon">📱</span>
+                                <span>T-Money</span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment_method" value="flooz">
+                                <span class="payment-icon">💳</span>
+                                <span>Flooz</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tmoney-number">Numéro T-Money/Flooz *</label>
+                        <input type="tel" id="tmoney-number" name="tmoney_number" required placeholder="+228 XX XX XX XX">
+                    </div>
+
+                    <!-- Upload Preuve -->
+                    <div class="form-group">
+                        <label for="proof">Preuve de paiement (Capture d'écran) *</label>
+                        <div class="file-upload">
+                            <input type="file" id="proof" name="proof" accept="image/*" required>
+                            <p>Glissez-déposez votre capture ou cliquez pour sélectionner</p>
+                            <small>Formats acceptés: JPG, PNG (Max 5MB)</small>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message (optionnel)</label>
+                        <textarea id="message" name="message" rows="3" placeholder="Informations supplémentaires..."></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-paper-plane"></i> Soumettre ma demande
+                    </button>
+
+                    <div class="form-info">
+                        <i class="fas fa-info-circle"></i>
+                        <p>Après soumission, nous vérifierons votre paiement et vous enverrons vos cryptos dans les plus brefs délais.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Richange. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
